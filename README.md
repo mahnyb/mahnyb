@@ -10,3 +10,6 @@ In the long term, I hope to pursue a PhD and build a research career dedicated t
 
 I'm always eager to collaborate and learn from experts. If you're working in this space or have research opportunities, I'd love to connect. Feel free to contact me via email at contact@mahnybarazandehtar.com.
 
+### Publications
+
+Mahny Barazandehtar, "[Benchmarking Post-Quantum Cryptography in Federated Learning Under Network Degradation: A Conservation Sensor Network Case Study](https://ieeexplore.ieee.org/document/11779208)," *2026 19th International Conference on Information Security and Cryptology (ISCTürkiye)*, Ankara, Türkiye, 2026, pp. 1-7, doi: [10.1109/(ISCTrkiye)72907.2026.11779208](https://doi.org/10.1109/%28ISCTrkiye%2972907.2026.11779208).
